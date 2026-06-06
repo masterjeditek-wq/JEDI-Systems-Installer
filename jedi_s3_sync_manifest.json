@@ -1,0 +1,54 @@
+{
+    "system_name": "JEDI Integrated Platform",
+    "version": "2.0.0-Hatch",
+    "timestamp": "2026-06-06T21:14:55.044935",
+    "memory_parameters": {
+        "kb_extension": true,
+        "smpo_ink_sync": true,
+        "wongi_integration": true,
+        "ai_memory_track": "enabled"
+    },
+    "portals": [
+        {
+            "name": "Main",
+            "url": "https://jeditek.com.au"
+        },
+        {
+            "name": "WONGI",
+            "url": "https://jeditek.net"
+        },
+        {
+            "name": "Nexus Beacon",
+            "url": "https://nexus.jeditek.net"
+        },
+        {
+            "name": "AlphaPrime",
+            "url": "https://alphaprime.jeditek.com.au"
+        },
+        {
+            "name": "iSkoolEDU",
+            "url": "https://iskooledu.jeditek.com.au/fmi/webd"
+        },
+        {
+            "name": "MediVac One",
+            "url": "https://wongi.com.au"
+        },
+        {
+            "name": "Master Class",
+            "url": "https://master.jeditek.com.au"
+        },
+        {
+            "name": "JEDI Church",
+            "url": "https://jedi-church.manus.space"
+        },
+        {
+            "name": "SMPO Ink",
+            "url": "https://smpo-ink.manus.space"
+        }
+    ],
+    "s3_sync_targets": [
+        "s3://jedi-central-sync/backups/",
+        "s3://jedi-central-sync/knowledge-base/",
+        "s3://jedi-central-sync/ai-memory-track/"
+    ]
+}
